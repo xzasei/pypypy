@@ -21,7 +21,7 @@
 bool arbyz(wchar_t c);
 wchar_t low(wchar_t c);
 wchar_t Up(wchar_t c);
-bool findWord(std::wstring s, std::wstring w, bool ignoreCase = false);
+bool findWord(std::wstring s, std::wstring w, bool arbiz = false);
 
 int main()
 {
@@ -81,9 +81,9 @@ wchar_t Up(wchar_t c)
     return c == L'ё' ? L'Ё' : c;
 }
 
-bool findWord(std::wstring s, std::wstring w, bool ignoreCase)
+bool findWord(std::wstring s, std::wstring w, bool arbiz)
 {
-    if (ignoreCase)
+    if (arbiz)
     {
         for (wchar_t& c : s) c = low(c);
         for (wchar_t& c : w) c = low(c);
